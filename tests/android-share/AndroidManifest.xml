@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="cn.kongdang.sharetest" android:versionCode="1" android:versionName="1.0">
+    <uses-sdk android:minSdkVersion="26" android:targetSdkVersion="35"/>
+    <application android:label="@string/app_name" android:allowBackup="false">
+        <activity android:name=".SendActivity" android:exported="true" />
+        <provider android:name=".SampleFiles" android:authorities="cn.kongdang.sharetest.files"
+            android:exported="false" android:grantUriPermissions="true" />
+    </application>
+</manifest>

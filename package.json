@@ -1,0 +1,38 @@
+{
+  "name": "kongdang-jobs",
+  "version": "1.1.1",
+  "description": "大学生兼职助手 · Android 本地版",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "node tools/notices.mjs && tsc --noEmit && vite build",
+    "test": "tsx --test tests/*.test.ts",
+    "e2e": "node tests/browser.mjs",
+    "apk": "npm run build && bash tools/apk.sh",
+    "preview": "vite preview",
+    "examples": "tsx tools/examples.ts",
+    "layout": "node tests/layout.mjs",
+    "check": "npm test && npm run build && npm run e2e && npm run layout && node tests/pay-ui.mjs && node tests/pay-extras.mjs",
+    "offline": "node tools/notices.mjs && node tools/offline.mjs"
+  },
+  "dependencies": {
+    "@e965/xlsx": "0.20.3",
+    "fflate": "0.8.2",
+    "lucide-react": "0.577.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@types/jsdom": "30.0.0",
+    "@types/node": "24.19.5",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react": "5.2.0",
+    "jsdom": "27.4.0",
+    "playwright-core": "1.66.1",
+    "tsx": "4.23.16",
+    "typescript": "5.9.3",
+    "vite": "7.3.8"
+  }
+}
